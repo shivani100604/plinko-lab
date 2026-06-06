@@ -1,0 +1,12 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/api/rounds/[id]/reveal/route": "/api/rounds/[id]/reveal",
+  "/api/rounds/[id]/start/route": "/api/rounds/[id]/start",
+  "/api/rounds/commit/route": "/api/rounds/commit",
+  "/api/test/route": "/api/test",
+  "/api/verify/route": "/api/verify",
+  "/page": "/",
+  "/rounds/[id]/page": "/rounds/[id]",
+  "/verify/page": "/verify"
+}

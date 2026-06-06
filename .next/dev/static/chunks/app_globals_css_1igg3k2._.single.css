@@ -1,0 +1,34 @@
+/* [project]/app/globals.css [app-client] (css) */
+@tailwind base;
+
+@tailwind components;
+
+@tailwind utilities;
+
+body {
+  color: #fff;
+  background-color: #020617;
+  font-family: Inter, sans-serif;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3b82f6;
+  border-radius: 10px;
+}
+
+.glass-panel {
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  background: #111827b3;
+  border: 1px solid #ffffff1a;
+}
+
+button:active {
+  transform: scale(.98);
+}
+
+/*# sourceMappingURL=app_globals_css_1igg3k2._.single.css.map*/

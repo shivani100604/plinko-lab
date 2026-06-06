@@ -1,0 +1,28 @@
+// prisma/schema.prisma
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+   url      = env("DATABASE_URL")
+}
+
+model Round {
+  id               String   @id @default(cuid())
+  createdAt        DateTime @default(now())
+  status           String   // CREATED | STARTED | REVEALED
+  nonce            String
+  commitHex        String
+  serverSeed       String?
+  clientSeed       String
+  combinedSeed     String
+  pegMapHash       String
+  rows             Int      @default(12)
+  dropColumn       Int
+  binIndex         Int
+  payoutMultiplier Float
+  betCents         Int
+  pathJson         String   // JSON के बजाय String यूज़ करना SQLite के लिए आसान है
+  revealedAt       DateTime?
+}
